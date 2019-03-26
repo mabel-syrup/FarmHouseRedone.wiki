@@ -1,0 +1,12 @@
+# FarmHouseRedone Wiki
+This wiki documents the core functionality used by FarmHouseRedone.  Below you will find both documentation on functionality, rules, and naming conventions, as well as examples and tutorials on how to use this mod at various levels.
+
+## Overview
+FarmHouseRedone is aimed at map makers who want more control over the way the FarmHouse map in Stardew Valley works.  It does this by giving you control over several hard-coded features of the map, including walls, floors, spouse rooms, and more.  Below is a comprehensive list of all things FarmHouseRedone allows you to control.
+* Walls and Floors
+* Kitchen Location
+* Bed Location
+* Entry Location
+* Spouse Room Location, Appearance, and Behavior
+* Cellar Location, Appearance, and Behavior
+* Level 3 House Upgrades
