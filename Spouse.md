@@ -5,6 +5,10 @@ FarmHouseRedone gives mappers powerful control over the behavior of spouse rooms
 
 Just as with [walls and floors](https://github.com/mjSurber/FarmHouseRedone/wiki/Walls-and-Floors), you may define as many of these as you wish.  When the game detects that you are married, it will attempt to place **all** of the spouse rooms in this list, so long as the name blacklist and whitelist criteria are met.  Overlapping spouse rooms which are both allowed to spawn will often act unpredictably, so ensure that you either make overlapping spouse rooms mutually exclusive, or are using rooms which can overlap without issue.
 
+The coordinates for placing the spouse room are the **top left tile** of the region, which is typically the top of a wall.  The image below shows the region of placement in yellow, and the tile to find the coordinates of in green.
+
+![](https://i.gyazo.com/bfbaf73cb4a99086dff9ea3c640ea12d.png)
+
 ### Clearing Flags `-`
 Clearing flags define aspects of the spouse room to ignore when placing.  Below is a list of these flags.
 
