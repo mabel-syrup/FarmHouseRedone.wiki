@@ -37,14 +37,14 @@ to be read as
 `25 12`
 
 ***
-### `Walls` `x y label width height` [repeatable]
+### [Walls](https://github.com/mjSurber/FarmHouseRedone/wiki/Walls-and-Floors) `x y label width height` [repeatable]
 Working examples:
 
 `Walls` `15 3 Kitchen 9 3`
 
 `Walls` `15 3 Kitchen 9 3 1 3 Living 4 3 10 1 Kitchen 5 3`
 
-### `Floors` `x y label width height` [repeatable]
+### [Floors](https://github.com/mjSurber/FarmHouseRedone/wiki/Walls-and-Floors) `x y label width height` [repeatable]
 Working examples:
 
 `Floors` `1 6 Dining 9 27`
