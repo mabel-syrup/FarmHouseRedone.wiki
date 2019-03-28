@@ -29,6 +29,10 @@ Level 3 upgrade maps also **carry over map properties and tile properties**.  Th
 
 When creating warps in Level 3 upgrade maps, you have the option to create a "relative warp".  To create a relative warp, just use a tilde (`~`) to denote a coordinate as relative.  Any of the four coordinates can be made relative, even if the destination map is not the FarmHouse.  For example:
 
-`Warp` `
+`Warp` `~1 ~3 Cellar 3 2`
 
-These are warps whose coordinates are changed by the position in which it was spawned.  This is detailed in the diagram below.
+`Warp` `1 3 Cellar ~3 ~2`
+
+`Warp` `~1 3 Cellar ~3 2`
+
+These are warps whose coordinates are changed by the position in which it was spawned.  When used on both the X and Y coordinate of the Warp's "from" coordinates, you can envision a relative warp as being a warp for a tile coordinate on the map section.  `~1 ~1` would place a warp one tile right, and one tile down, from the top left corner of the pasted section, regardless of where that section is.  Mathematically, a relative warp simply adds the X or Y coordinate of the top left corner of the map section to any relative X or Y coordinates.  So `~5 ~0` on a Level 3 Upgrade pasted at `25 4` would turn those relative coordinates into `30 4`.
