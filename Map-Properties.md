@@ -71,7 +71,7 @@ Working example:
 
 `Cellar` `6 10`
 
-### `Level3` `x y [-destructive] [name]` [repeatable]
+### [`Level3`](https://github.com/mjSurber/FarmHouseRedone/wiki/Level-3-Upgrades) `x y [-destructive] [name]` [repeatable]
 Working examples:
 
 `Level3` `9 15`
