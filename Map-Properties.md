@@ -78,7 +78,7 @@ Working examples:
 
 `Level3` `9 15 12 26 attic 3 10 lounge -destructive`
 
-### `Spouse` `x y [-tag(s)] [!name blacklist] [+name whitelist] [=name override]` [repeatable]
+### `Spouse` `x y [-flag(s)] [!name blacklist] [+name whitelist] [=name override]` [repeatable]
 This property is much more complex than most others, with several optional fields.  Please visit the Spouse page for a more detailed explanation of the feature.
 
 Working examples:
