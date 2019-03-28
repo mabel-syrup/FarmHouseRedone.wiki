@@ -37,14 +37,14 @@ to be read as
 `25 12`
 
 ***
-### [Walls](https://github.com/mjSurber/FarmHouseRedone/wiki/Walls-and-Floors) `x y label width height` [repeatable]
+### [`Walls`](https://github.com/mjSurber/FarmHouseRedone/wiki/Walls-and-Floors) `x y label width height` [repeatable]
 Working examples:
 
 `Walls` `15 3 Kitchen 9 3`
 
 `Walls` `15 3 Kitchen 9 3 1 3 Living 4 3 10 1 Kitchen 5 3`
 
-### [Floors](https://github.com/mjSurber/FarmHouseRedone/wiki/Walls-and-Floors) `x y label width height` [repeatable]
+### [`Floors`](https://github.com/mjSurber/FarmHouseRedone/wiki/Walls-and-Floors) `x y label width height` [repeatable]
 Working examples:
 
 `Floors` `1 6 Dining 9 27`
@@ -78,8 +78,8 @@ Working examples:
 
 `Level3` `9 15 12 26 attic 3 10 lounge -destructive`
 
-### [Spouse](https://github.com/mjSurber/FarmHouseRedone/wiki/Spouse) `x y [-flag(s)] [!name blacklist] [+name whitelist] [=name override]` [repeatable]
-This property is much more complex than most others, with several optional fields.  Please visit the Spouse page for a more detailed explanation of the feature.
+### [`Spouse`](https://github.com/mjSurber/FarmHouseRedone/wiki/Spouse) `x y [-flag(s)] [!name blacklist] [+name whitelist] [=name override]` [repeatable]
+This property is much more complex than most others, with several optional fields.  Please visit the [Spouse](https://github.com/mjSurber/FarmHouseRedone/wiki/Spouse) page for a more detailed explanation of the feature.
 
 Working examples:
 
