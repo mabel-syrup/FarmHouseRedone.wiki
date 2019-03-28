@@ -51,22 +51,22 @@ Working examples:
 
 `Floors` `1 6 Dining 9 27 11 1 Hall 4 3 11 6 Dining 5 3`
 
-### `Entry` `x y`
+### [`Entry`](https://github.com/mjSurber/FarmHouseRedone/wiki/Relocations) `x y`
 Working example:
 
 `Entry` `1 6`
 
-### `Kitchen` `x y`
+### [`Kitchen`](https://github.com/mjSurber/FarmHouseRedone/wiki/Relocations) `x y`
 Working example:
 
 `Kitchen` `14 8`
 
-### `Bed` `x y`
+### [`Bed`](https://github.com/mjSurber/FarmHouseRedone/wiki/Relocations) `x y`
 Working example:
 
 `Bed` `8 3`
 
-### `Cellar` `x y`
+### [`Cellar`](https://github.com/mjSurber/FarmHouseRedone/wiki/Relocations) `x y`
 Working example:
 
 `Cellar` `6 10`
