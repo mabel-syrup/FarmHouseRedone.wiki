@@ -2,7 +2,11 @@ FarmHouse Redone allows modders to change the way the farm's patio is customized
 
 ## Patio Maps
 
-To create a custom patio layout, you must create a new map file named `Patio_<Spouse Name>.tbin` -- one for each spouse whose patio you want to customize.  For example, if you want to change the patio when the player marries Maru, you would create `Patio_Maru.tbin`.  Place these maps in the `/assets/maps/` directory.
+The most straightforward way to create a custom patio layout is to create a new map file named `Patio_<Spouse Name>.tbin` -- one for each spouse whose patio you want to customize.  For example, if you want to change the patio when the player marries Maru, you would create `Patio_Maru.tbin`.  There are then two ways to make the map available for FarmHouseRedone to use:
+
+* Place the map in FarmHouseRedone's `/assets/maps/` directory, overwriting the default map.
+* Use Content Patcher to load the file under the `Maps/Patio_<Spouse Name>` asset key.  This is better if you plan to distribute the map as part of a content pack mod.
+
 
 ## Patio Map Property Formats
 
